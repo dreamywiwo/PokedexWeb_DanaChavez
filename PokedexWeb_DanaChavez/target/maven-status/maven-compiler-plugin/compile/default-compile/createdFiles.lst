@@ -1,0 +1,4 @@
+servlets\Registro.class
+models\Pokemon.class
+com\mycompany\pokedexweb_danachavez\JakartaRestConfiguration.class
+com\mycompany\pokedexweb_danachavez\resources\JakartaEE8Resource.class
